@@ -1,3 +1,5 @@
+![Sensor](https://github.com/ntk4/UnitySensorySystem/blob/master/Documentation/Screenshots/Sensor.png?raw=true)
+
 # Sensory Systems in Game AI #
 The purpose of a Sensory System in Game Artificial Intelligence is to provide Senses (Vision, Hearing etc.) to AI agents in order to perceive specific types of stimuli (hereafter signals) in the game world. 
 The stimuli can be nearly anything that is perceivable by a set of senses, such as:
