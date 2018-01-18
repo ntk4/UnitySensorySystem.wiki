@@ -41,7 +41,7 @@ If you run it you'll notice two characters:
 * The red one is the enemy NPC, who for the purpose of the demo scene is stationary.
 
 By moving the player around the NPC log messages appear in the Unity console. The messages are e.g. "I see you! High awareness" when the player passes exactly in front, "I see you! Low awareness" when the player is at a very close distance and behind the NPC. 
-![](https://bitbucket.org/repo/eak76z/images/2654673766-scene2.PNG)
+![](https://github.com/ntk4/UnitySensorySystem/blob/master/Documentation/Screenshots/scene2.png?raw=true)
 
 
 Next step: see [how to set up a sensory system in your project](https://bitbucket.org/ntk4/unitysensorysystem/wiki/Scene%20set%20up)
